@@ -1,0 +1,45 @@
+# Compiled class files
+*.class
+
+# Build output
+build/
+out/
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+*.pid
+spring-app.log
+
+# Claude Code
+.claude/
+
+# Environment variables
+.env
+*.env
+
+# Package files
+*.jar
+*.war
+*.ear
